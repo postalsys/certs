@@ -1,6 +1,6 @@
 {
     "name": "@postalsys/certs",
-    "version": "3.0.3",
+    "version": "3.0.4",
     "description": "Manage Let's Encrypt certificates",
     "type": "module",
     "main": "./dist/cjs/certs.js",
