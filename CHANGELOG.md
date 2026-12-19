@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.6](https://github.com/postalsys/certs/compare/v3.0.5...v3.0.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* update dependencies ([82e869a](https://github.com/postalsys/certs/commit/82e869a09d5450385da20cfe0964e837ffb0fc5f))
+
 ## [3.0.5](https://github.com/postalsys/certs/compare/v3.0.4...v3.0.5) (2026-12-09)
 
 
