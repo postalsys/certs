@@ -68,7 +68,8 @@ Systems projects (notably EmailEngine, through `require()` inside a pkg binary).
 ### Storage layout
 
 A certificate record is split across Redis fields on purpose. `SIDE_FIELDS` in `src/certs.ts`
-(`privateKey`, `lastCheck`, `lastError`, `renewalInfo`) each get their own field; everything else is
+(`privateKey`, `lastCheck`, `lastError`, `renewalInfo`) each get their own field, and `certVersion` is
+a counter field bumped with `HINCRBY` whenever a certificate is written; everything else is
 merged into one `domain:<d>:data` blob by a read-then-write. That merge is only safe under the
 per-domain operation lock, so anything written from a path that does not hold the lock has to be a
 side field. Renewal information is refreshed in the background, which is exactly why it is one.
